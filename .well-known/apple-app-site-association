@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["T8LWG3V8MA.com.borbole.ForkTheVote"],
+        "components": [
+          { "/": "/ForkTheVote/join*", "comment": "Fork the Vote invite links" }
+        ]
+      }
+    ]
+  }
+}
